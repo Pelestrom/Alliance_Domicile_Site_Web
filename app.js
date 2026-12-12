@@ -1,7 +1,7 @@
 /* Alliance Domicile — site autonome, sans dépendance ni collecte côté serveur. */
 (() => {
   'use strict';
-  const phone = '212781863430';
+  const phone = '212620262749';
   const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
   const syncMotion = () => document.documentElement.classList.toggle('motion-ready', !motionPreference.matches);
   syncMotion();

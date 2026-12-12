@@ -30,8 +30,8 @@ Après publication, vérifiez le site à son adresse HTTPS sur un téléphone. C
 - Parcours familles et candidates avec libellés adaptés.
 - Formulaire préparant un message WhatsApp et vérifiant les champs nécessaires.
 - Choix « Autre ville au Maroc » avec champ de précision.
-- Appel direct : +212 781 863 430.
-- WhatsApp : https://wa.me/212781863430.
+- Appel direct : +212 620 262 749.
+- WhatsApp : https://wa.me/212620262749.
 - Questions fréquentes et fenêtre d'information sur les données.
 
 ## Le formulaire
