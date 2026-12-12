@@ -120,6 +120,8 @@
   const header = document.querySelector('.site-header');
   const progress = document.querySelector('.reading-progress');
   const quickContact = document.querySelector('.mobile-contact');
+  const whatsappFloat = document.querySelector('.whatsapp-float');
+  const formCard = document.querySelector('.form-card');
   const hero = document.querySelector('#accueil');
   const contact = document.querySelector('#contact');
   const navLinks = [...navigation.querySelectorAll('a')];
@@ -138,6 +140,10 @@
     const heroPassed = hero.getBoundingClientRect().bottom < headerBottom;
     const contactAhead = contact.getBoundingClientRect().top > window.innerHeight;
     quickContact.hidden = !(window.innerWidth <= 640 && heroPassed && contactAhead);
+    // Le bouton flottant s'efface quand il recouvrirait le formulaire (petits écrans).
+    const floatBox = whatsappFloat.getBoundingClientRect();
+    const formBox = formCard.getBoundingClientRect();
+    whatsappFloat.classList.toggle('is-hidden', formBox.right > floatBox.left && formBox.top < floatBox.bottom && formBox.bottom > floatBox.top);
   }
   function scheduleScrollUI() {
     if (!scrollScheduled) { scrollScheduled = true; requestAnimationFrame(updateScrollUI); }
